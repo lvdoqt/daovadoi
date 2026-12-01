@@ -2,6 +2,7 @@
 
 **Giai đoạn:** 01/12/2026 – 31/12/2026  
 **Ngày lập:** 30/11/2026  
+**Cập nhật:** 01/12/2026 — loạt Trang Tử 16 bài đã hoàn tất; ngày 07/12 và 14/12 dành cho bài 15–16.
 **Chủ đề tháng:** Khép năm bằng một nhịp chậm  
 **Nhịp xuất bản:** 5 bài/ngày, mỗi luồng 1 bài  
 **Tổng khối lượng:** 31 ngày × 5 luồng = **155 bài**
@@ -37,9 +38,9 @@ Tháng 12 tiếp nối trực tiếp tháng 11. Các bài 27–30/11 đã đặt
 | Thiền & thực hành | `thien-va-thuc-hanh` | 31 | 700–1.100 từ | Thực hành có thời lượng, các bước, cách xử lý xao lãng |
 | **Tổng** | | **155** | | |
 
-**Lưu ý về Trang Tử:** giữ nguyên quy ước của tháng 11 — `category: "dao-va-doi"`, bài độc lập, **không gắn `series`/`chapter`**, để không xung đột với lộ trình 16 bài tại `/trang-tu`. Đây là 31 bài độc lập, không phải số thiên của tác phẩm.
+**Lưu ý về Trang Tử:** giữ quy ước của tháng 11 — `category: "dao-va-doi"`, bài độc lập, **không gắn `series`/`chapter`**, để không xung đột với lộ trình 16 bài tại `/trang-tu`. Tháng này có **29 bài độc lập**, cộng hai bài khép loạt 16 bài: bài 15 ngày 07/12 và bài 16 ngày 14/12 (có `series`/`chapter`). Đây không phải số thiên của tác phẩm.
 
-**Về các chuỗi cũ:** loạt Giáo dục 24 bài tiếp tục theo `KE-HOACH-NOI-DUNG-GIAO-DUC.md` (bài 5 dự kiến 16/12). Đạo Đức Kinh và Kinh Dịch đã hoàn thành, không nằm trong lịch 5 bài/ngày; nếu có bài bổ sung, tách kế hoạch riêng.
+**Về các chuỗi cũ:** loạt Giáo dục 24 bài (Phần A) tiếp tục theo `KE-HOACH-NOI-DUNG-GIAO-DUC.md` — bài 5 ngày 16/12, bài 6 ngày 20/12, bài 7 ngày 23/12, bài 8 ngày 27/12, bài 9 ngày 30/12. Từ 01/12/2026, tài liệu này có thêm **Phần B**: mười bài chuyên đề thời sự giáo dục (B1–B10) đăng ngày 03, 05, 10, 12, 15, 17, 19, 22, 26 và 29/12 — những ngày có thêm bài thứ sáu ngoài năm luồng, cần soát tải biên tập. Đạo Đức Kinh và Kinh Dịch đã hoàn thành, không nằm trong lịch 5 bài/ngày; nếu có bài bổ sung, tách kế hoạch riêng.
 
 **Về trạng thái tháng 11:** đã hoàn tất 150/150 bài, 30 ngày × 5 luồng. Ngày 24/11 đã được bổ sung đủ 4 luồng còn thiếu vào 01/12/2026, không dời bài tháng 11 sang tháng 12 chỉ để "đủ lịch". Chi tiết tại mục "Cập nhật 01/12/2026" trong [KE-HOACH-NOI-DUNG-THANG-11-2026.md](KE-HOACH-NOI-DUNG-THANG-11-2026.md).
 
@@ -71,14 +72,14 @@ Mỗi dòng có đủ 5 bài, mỗi luồng đúng 1 bài. Tiêu đề là đề
 | 04/12 | Giữ nhịp đã có | Nhịp cũ vẫn đáng giữ | Giữ nhịp hơn là tăng tốc | Người biết nhịp không cần chạy | Chăm phần đang có | Năm phút ngồi yên đầu ngày |
 | 05/12 | Nói rõ điều cần | Nói rõ điều mình cần thay vì chờ đoán | Câu hỏi đi trước câu trả lời | Không biết cũng là một chỗ đứng | Chánh ngữ trong một câu hỏi nhỏ | Dừng ba hơi trước khi trả lời |
 | 06/12 | Nhận lời giúp đỡ | Nhận giúp mà không thấy mình yếu | Cho và nhận cần cùng một sự tôn trọng | Giúp mà không đứng ra trước | Ngại nhận sự giúp đỡ | Nhận một hơi thở như một món quà |
-| 07/12 | Nhìn lại tuần đầu | Một tuần đầu đã dạy mình gì | Không cần tuần nào cũng tiến xa | Nhìn lại mà không tự trách | Tùy hỷ với phần mình đã làm | Viết ba dòng nhìn lại tuần đầu |
+| 07/12 | Nhìn lại tuần đầu | Một tuần đầu đã dạy mình gì | Không cần tuần nào cũng tiến xa | Bài 15 — Người thợ làm bánh xe: điều sách vở cần ở trải nghiệm | Tùy hỷ với phần mình đã làm | Viết ba dòng nhìn lại tuần đầu |
 | 08/12 | Chăm thân trước đã | Ăn một bữa đúng giờ | Thân là chỗ đứng của tâm | Dưỡng sinh không phải dài hơn | Chăm thân để có sức tu tập | Mười phút nằm thả lỏng |
 | 09/12 | Giữ sức giữa ngày | Nghỉ trước khi cơ thể báo động | Dừng lại cũng là một phần của việc | Đừng để công việc nuốt mất mình | Ăn uống vừa phải là một thực hành | Nằm thả lỏng năm phút giữa ngày |
 | 10/12 | Người thân đang già đi | Ngồi cạnh người thân lâu hơn một chút | Thương người thân mà không kiểm soát | Cha mẹ và con cái không cùng nhịp | Hiếu kính không phải chiều theo mọi điều | Nghe người thân mà không chen lời |
 | 11/12 | Giữ giới hạn dịu dàng | Nói không mà không đóng cửa | Giới hạn không phải tường thành | Cây biết nghiêng để không gãy | Lòng tốt cần đi cùng trí tuệ | Đặt tay lên ngực trước khi nói không |
 | 12/12 | Đủ trong thường ngày | Ghi ba điều bình thường đang nâng mình | Biết đủ giữa một đời nhiều hơn | Chiếc bát và sự đủ dùng | Biết đủ không phải dừng lại | Ghi ba điều đang có mà không xếp hạng |
 | 13/12 | Lắng nghe trước | Nghe người khác mà không vội khuyên | Hiểu người không cần đồng ý | Nghe bằng cả chỗ trống | Lắng nghe như một thực hành từ bi | Nghe hết trước khi trả lời |
-| 14/12 | Xem lại một tuần | Điều gì đã đủ trong hai tuần đầu | Điều gì đang dư trong mình | Ao nhỏ không đo được biển lớn | Nhìn lại động cơ trước một việc nhỏ | Mười phút nhìn lại hai tuần |
+| 14/12 | Xem lại một tuần | Điều gì đã đủ trong hai tuần đầu | Điều gì đang dư trong mình | Bài 16 — Sau những trang Trang Tử, ta mang theo câu hỏi nào? | Nhìn lại động cơ trước một việc nhỏ | Mười phút nhìn lại hai tuần |
 | 15/12 | Giữa tháng, dồn việc | Chọn một việc cho hôm nay | Chọn ít hơn để việc rõ hơn | Việc nhiều không đồng nghĩa nhiều hơn | Chánh tư duy trước một quyết định nhỏ | Viết ý định trước khi mở sổ việc |
 | 16/12 | Không hứa quá | Nói rõ giới hạn trước khi hứa | Lời hứa nhỏ và lòng tin lâu dài | Lời nói không thay được việc | Chánh ngữ trước một lời hứa | Dừng lại một nhịp trước phản ứng vội |
 | 17/12 | Sửa quy trình, đừng trách | Sửa quy trình thay vì trách người | Nhìn hoàn cảnh trước khi trách một người | Người đầu bếp Đinh và chỗ khó | Nhận lỗi mà không tự xóa mình | Viết ba dòng về một lỗi không tự mắng |

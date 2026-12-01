@@ -1,12 +1,12 @@
 ﻿# Kế hoạch nội dung Trang Tử — Đọc để rộng lòng, sống để tự do
 
-Ngày lập: 13/09/2026. **Cập nhật 18/09/2026:** đã biên soạn và đưa vào kho **13/16 bài**. Bốn bài đầu đặt ngày 14/09/2026; ba bài tiếp theo, số 5–7, đặt ngày 18/09/2026 theo yêu cầu viết tiếp của người dùng. Chưa xác nhận triển khai website; phần còn lại của lịch vẫn là dự kiến.
+Ngày lập: 13/09/2026. **Cập nhật 01/12/2026:** đã biên soạn và đưa vào kho **16/16 bài**, hoàn tất mùa đầu. Bài 1–4 đặt ngày 14/09/2026; bài 5–7 ngày 18/09; bài 8–10 ngày 20/09; bài 11–13 ngày 23/09; bài 14 ngày 01/10; bài 15 ngày 07/12; bài 16 ngày 14/12. Trang `/trang-tu` đã triển khai và tự nhận đủ 16 bài từ Content Collections.
 
 ## 1. Mục tiêu và phạm vi
 
 Xây dựng loạt nhập môn Trang Tử dành cho người đọc đã đi cùng Kinh Dịch và Đạo Đức Kinh, đồng thời bảo đảm người mới có thể bắt đầu từ bất kỳ bài nào. Trọng tâm là cách nhìn, ngôn ngữ, tự do và những giới hạn của sự hiểu biết; mỗi bài mở ra một câu hỏi cụ thể trong đời sống.
 
-Mùa đầu gồm **16 bài**. Đề xuất ban đầu là một bài mỗi tuần, bắt đầu sau hai loạt hiện tại. Theo yêu cầu ngày 14/09/2026, triển khai ngay bốn bài đầu; ngày 18/09 viết tiếp bài 5–7. Chưa gán lịch cho bài 8–16. Đây là loạt riêng, không thay lịch sáu bài/ngày của tháng 9/2026.
+Mùa đầu gồm **16 bài**. Đề xuất ban đầu là một bài mỗi tuần, bắt đầu sau hai loạt hiện tại. Theo yêu cầu ngày 14/09/2026, triển khai ngay bốn bài đầu; ngày 18/09 viết tiếp bài 5–7. Lịch các bài 8–16 được ghi theo tiến độ thực tế ở các mục dưới. Đây là loạt riêng, không thay lịch sáu bài/ngày của tháng 9/2026.
 
 Đây là tuyển đọc: đi qua cả bảy thiên Nội thiên và chọn thêm hai thiên Ngoại thiên. Mùa đầu không đặt mục tiêu diễn giải trọn bộ 33 thiên. Bản truyền hiện hành chia thành Nội thiên 1–7, Ngoại thiên 8–22 và Tạp thiên 23–33; vấn đề tác giả và quá trình hình thành văn bản cần được trình bày thận trọng. [Nguồn: Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/zhuangzi/).
 
@@ -136,6 +136,27 @@ Một bài đạt yêu cầu khi có nguồn truy ngược được, phân biệ
 | 13 | [Thu thủy: bước ra khỏi khoảng trời quen thuộc](../src/content/dao-va-doi/trang-tu-13-thu-thuy.md) | Thu thủy, thiên 17: Hà Bá gặp Bắc Hải Nhược |
 
 Đã lập [phiếu nguồn và dàn ý bài 11–13](NGUON-VA-DAN-Y-TRANG-TU-11-13.md), cập nhật mục lục bài giới thiệu; sơ đồ `/trang-tu#so-do` và điều hướng series tự nhận các bài mới từ Content Collections. Bài 13 chỉ dẫn về bài đã có và sơ đồ, không tạo liên kết đến bài 14 chưa xuất bản. Chưa xác nhận triển khai website.
+
+## Tiến độ ngày 01/10/2026
+
+Đã bổ sung bài 14, đưa kho lên **14/16 bài**. Bài có `date` `2026-10-01`; series `trang-tu-doc-va-song`, `chapter` 14.
+
+| Bài | Nội dung đã biên soạn | Văn bản trọng tâm |
+|---|---|---|
+| 14 | [Niềm vui của cá: ta hiểu người khác đến đâu?](../src/content/dao-va-doi/trang-tu-14-niem-vui-cua-ca.md) | Thu thủy, thiên 17: đối thoại trên cầu sông Hào |
+
+Bài 14 nối tiếp bài 13 và hoàn tất phần đọc văn bản của chặng 4. Hai bài 15–16 còn lại thuộc phần khép loạt.
+
+## Tiến độ ngày 01/12/2026
+
+Đã bổ sung bài 15 và 16, đưa kho lên **16/16 bài** — hoàn tất mùa đầu. Bài 15 có `date` `2026-12-07`, bài 16 có `date` `2026-12-14`; cả hai dùng series `trang-tu-doc-va-song`, `chapter` 15–16.
+
+| Bài | Nội dung đã biên soạn | Văn bản trọng tâm |
+|---|---|---|
+| 15 | [Người thợ làm bánh xe: điều sách vở cần ở trải nghiệm](../src/content/dao-va-doi/trang-tu-15-nguoi-tho-lam-banh-xe.md) | Thiên đạo, thiên 13: Luân Biển đối thoại với vua Hoàn |
+| 16 | [Sau những trang Trang Tử, ta mang theo câu hỏi nào?](../src/content/dao-va-doi/trang-tu-16-sau-nhung-trang-trang-tu.md) | Tổng kết lượt đọc; mục lục 16 bài |
+
+Trong cùng đợt, đã bỏ `series`/`chapter` khỏi hai bài hằng ngày bị gắn nhầm (`trang-tu-nguoi-tho-va-su-chuyen-tam.md` và `trang-tu-14-cay-cong-va-cong-dung.md`) để sơ đồ `/trang-tu` hiển thị đúng bài 5 và bài 14. Bốn phiếu nguồn 01–04, 05–07, 08–10 và 11–13 đã được khôi phục trong `docs/`. Trang lộ trình tự nhận đủ 16 bài từ Content Collections; `npm run build` được chạy lại sau thay đổi.
 
 ## 8. Nguồn đối chiếu ban đầu
 

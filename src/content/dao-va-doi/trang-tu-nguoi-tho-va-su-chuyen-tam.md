@@ -4,8 +4,6 @@ excerpt: "Qua hình ảnh người thợ trong Trang Tử, ta gặp một cách 
 date: "2026-10-05"
 category: "dao-va-doi"
 tags: ["Trang Tử", "chuyên tâm", "đọc và sống"]
-series: "trang-tu-doc-va-song"
-chapter: 5
 ---
 
 ## Khi bàn tay không còn tranh với việc

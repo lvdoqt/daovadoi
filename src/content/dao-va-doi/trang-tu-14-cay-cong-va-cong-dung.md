@@ -4,8 +4,6 @@ excerpt: "Một cái cây không thẳng có thể không hợp với thước �
 date: "2026-10-04"
 category: "dao-va-doi"
 tags: ["trang-tu", "giá trị", "góc nhìn"]
-series: "trang-tu-doc-va-song"
-chapter: 14
 ---
 
 Trong một buổi tuyển người, ứng viên trả lời chậm, không quen tự giới thiệu và không có thành tích dễ đặt lên bảng. Người phỏng vấn ghi chú: “Không nổi bật.” Một người khác nhìn thấy anh ta kiên nhẫn sửa những lỗi nhỏ mà mọi người thường bỏ qua. Cùng một con người, hai cách nhìn tạo ra hai kết luận khác nhau.
