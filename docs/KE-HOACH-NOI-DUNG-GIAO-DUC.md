@@ -8,6 +8,8 @@
 
 > **Cập nhật 27/11/2026:** bài 1 đã biên soạn và đưa vào `src/content/giao-duc/vi-sao-con-nguoi-bat-dau-lap-truong.md`, chuyên mục `giao-duc` đã khai báo trong `src/data/posts.ts`, xuất hiện trên menu, trang chủ (`CHỌN MỘT LỐI ĐI`, ô 08), trang `/chuyen-muc/giao-duc`, tìm kiếm, RSS và sitemap. `npm run build` thành công. Các bài 2–24 vẫn là dự kiến.
 
+> **Cập nhật 30/11/2026:** đã biên soạn và đưa vào kho **4/24 bài** (chặng 1 hoàn thành). Các bài 2–4 giữ nguyên điểm dừng và câu hỏi mang về như lộ trình, `date` theo lịch gợi ý (06/12, 09/12, 13/12/2026). Mỗi bài có nguồn đối chiếu, ít nhất một liên kết nội bộ tới bài đã có, và tuân thủ cấu trúc 8 phần của kế hoạch. Bước tiếp theo là bài 5 (tu viện châu Âu trung cổ), dự kiến 16/12/2026; trước khi viết cần lập phiếu nguồn riêng theo mục 8.
+
 > Đây là kế hoạch biên soạn. Các bài chưa viết giữ trong `docs/` dạng định hướng; khi hoàn tất được đưa vào `src/content/giao-duc/`.
 
 ## 1. Mục tiêu và phạm vi

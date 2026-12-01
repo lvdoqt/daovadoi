@@ -181,3 +181,25 @@ Nếu tiến độ chậm, ưu tiên giữ đủ 5 luồng và giảm độ dài
 - Cụm 20/11 và cụm 29–30/11 hoàn chỉnh, có liên kết chéo.
 - `npm run build` thành công; không có liên kết nội bộ hỏng.
 - Không có bài trùng chủ đề hoặc trùng slug với nội dung đã xuất bản.
+
+## Cập nhật tiến độ 30/11/2026
+
+Đã biên soạn và đưa vào kho **10 bài cho ngày 25–26/11**, đúng 5 luồng mỗi ngày theo lịch đề tài mục 5:
+
+- **25/11:** [Chia sẻ thời gian, không chỉ tiền](../src/content/cuoc-song/chia-se-thoi-gian-khong-chi-tien.md), [Của cải không chỉ để giữ](../src/content/dao-va-doi/cua-cai-khong-chi-de-giu.md), [Trang Tử: Ao nhỏ không đo được biển lớn](../src/content/dao-va-doi/trang-tu-ao-nho-khong-do-duoc-bien-lon.md), [Bố thí trong khả năng, không phô trương](../src/content/phat-giao/bo-thi-trong-kha-nang-khong-pho-truong.md), [Mang một món đồ không dùng đến cho người cần](../src/content/thien-va-thuc-hanh/mang-mot-mon-do-khong-dung-den-cho-nguoi-can.md).
+- **26/11:** [Khen một người mà không cần hạ mình](../src/content/cuoc-song/khen-mot-nguoi-ma-khong-can-ha-minh.md), [Không đứng trước mặt người mình nâng](../src/content/dao-va-doi/khong-dung-truoc-mat-nguoi-minh-nang.md), [Trang Tử: Người giỏi không cần là người nổi bật](../src/content/dao-va-doi/trang-tu-nguoi-gioi-khong-can-la-nguoi-noi-bat.md), [Tùy hỷ trước thành công của người](../src/content/phat-giao/tuy-hy-truoc-thanh-cong-cua-nguoi.md), [Nhớ một người đã giúp mình thành công](../src/content/thien-va-thuc-hanh/nho-mot-nguoi-da-giup-minh-thanh-cong.md).
+
+Tại thời điểm 30/11, ngày 24/11 mới có **1/5 bài** (luồng Trang Tử, [Hỗn Độn và cái giá của việc sửa người khác](../src/content/dao-va-doi/trang-tu-hon-don-va-cai-gia-cua-viec-sua-nguoi-khac.md)); bốn luồng còn lại được giữ nguyên, không dời sang tháng 12. Đã bổ sung bốn bài này vào 01/12/2026 — xem mục cập nhật cuối.
+
+Tiếp đó đã hoàn tất **20 bài cho 27–30/11**, đúng 5 luồng mỗi ngày. Các bài Trang Tử mới tiếp tục dùng `category: "dao-va-doi"`, không gắn `series`/`chapter`, đúng quy ước mục 3. Nguồn đã đối chiếu: AN 5.148, MN 10, MN 27, Dhp 183 và Dhp 204 cho luồng Phật giáo; Wikisource Hán văn cho *Dưỡng sinh chủ*, *Sơn mộc*, *Đại tông sư* và *Tiêu dao du* (đoạn Hứa Do). Tất cả liên kết nội bộ đều trỏ tới bài đã tồn tại. Kế hoạch tháng 12 được lập tại [KE-HOACH-NOI-DUNG-THANG-12-2026.md](KE-HOACH-NOI-DUNG-THANG-12-2026.md).
+
+## Cập nhật 01/12/2026
+
+Đã bổ sung **4 bài còn thiếu của 24/11**, hoàn tất **150/150 bài** theo lịch đề tài mục 5:
+
+- [Giúp người khác mà không làm họ yếu đi](../src/content/cuoc-song/giup-nguoi-khac-ma-khong-lam-ho-yeu-di.md) — Cuộc sống.
+- [Nâng người không phải bế người](../src/content/dao-va-doi/nang-nguoi-khong-phai-be-nguoi.md) — Đạo & đời, trích Mạnh Tử, *Tận tâm hạ*, đoạn 5 ([nguyên văn Wikisource](https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E7%9B%A1%E5%BF%83%E4%B8%8B)).
+- [Từ bi có trí tuệ mới không làm hại](../src/content/phat-giao/tu-bi-co-tri-tue-moi-khong-lam-hai.md) — Phật giáo, trích AN 5.159, *Udayi Sutta* ([bản Thanissaro Bhikkhu](https://www.accesstoinsight.org/tipitaka/an/an05/an05.159.than.html)).
+- [Hỏi trước khi giúp](../src/content/thien-va-thuc-hanh/hoi-truoc-khi-giup.md) — Thiền & thực hành, có thời lượng, các bước, cách xử lý xao lãng và ghi chú không thay thế tư vấn y tế.
+
+Cùng với bài Trang Tử có sẵn, 24/11 có đúng 5 bài, mỗi luồng 1 bài. Mọi liên kết nội bộ trỏ tới file đã tồn tại; `npm run build` thành công, 672 trang được tạo. Tiêu chí hoàn thành ở mục 10 đã đạt.
