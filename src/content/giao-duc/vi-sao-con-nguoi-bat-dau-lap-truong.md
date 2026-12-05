@@ -1,7 +1,7 @@
 ---
 title: "Vì sao con người bắt đầu lập trường?"
 excerpt: "Trước khi có lớp học, đã có người ngồi dạy người khác cách ghi nhớ. Điều họ truyền không chỉ là chữ viết."
-date: "2026-12-02"
+date: "2026-12-01"
 category: "giao-duc"
 tags: ["giao-duc", "lich-su-giao-duc"]
 thumbnail: "craft"

@@ -1,7 +1,7 @@
 ---
 title: "Paideia: người Hy Lạp cổ đại muốn đứa trẻ thành ai?"
 excerpt: "Trước khi có điểm số và bảng xếp hạng, người Hy Lạp đã gọi việc dạy một người là paideia: đặt một đứa trẻ thành hình. Câu hỏi về thành công vì thế không mới."
-date: "2026-12-06"
+date: "2026-12-02"
 category: "giao-duc"
 tags: ["giao-duc", "lich-su-giao-duc", "hy-lap-co-dai"]
 thumbnail: "lantern"

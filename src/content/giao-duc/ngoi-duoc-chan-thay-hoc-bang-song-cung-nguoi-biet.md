@@ -1,7 +1,7 @@
 ---
 title: "Ngồi dưới chân thầy: học bằng sống cùng người biết"
 excerpt: "Có những điều không nằm trong sách, chỉ hiện ra khi ta ở bên một người làm nghề và được họ sửa cho ngay lúc ta hư."
-date: "2026-12-13"
+date: "2026-12-04"
 category: "giao-duc"
 tags: ["giao-duc", "lich-su-giao-duc", "guru-shishya", "phat-giao"]
 thumbnail: "craft"

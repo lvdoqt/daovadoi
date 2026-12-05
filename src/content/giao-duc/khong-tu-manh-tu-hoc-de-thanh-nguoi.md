@@ -1,7 +1,7 @@
 ---
 title: "Khổng Tử, Mạnh Tử: học để thành người, không chỉ để làm quan"
 excerpt: "Trong loạn lạc thời Xuân Thu – Chiến Quốc, Khổng Tử và Mạnh Tử đặt chữ 'học' vào một chỗ khác: không chỉ để có chức, mà để thành một người giữ được đời."
-date: "2026-12-09"
+date: "2026-12-03"
 category: "giao-duc"
 tags: ["giao-duc", "lich-su-giao-duc", "nho-hoc"]
 thumbnail: "mountain"
