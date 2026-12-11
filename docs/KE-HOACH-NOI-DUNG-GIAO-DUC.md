@@ -428,3 +428,4 @@ tags: ["giao-duc", "chinh-sach-giao-duc", "thoi-su-2026"]
 ### Nhật ký rà soát
 
 - **05/12/2026 — viết lại kế hoạch.** Chuyển từ hai nhịp sang ba luồng hằng ngày; kéo 24 bài lịch sử thành 31, mười bài thời sự thành 31, thêm 31 bài hiện đại. Ghi chú việc đổi `date` của bốn bài đã đăng và việc bổ sung các vị trí 01–05/12.
+- **11/12/2026 — viết đủ đến hôm nay (01–11/12, 33 bài).** Bổ sung 20 bài còn thiếu của 05–11/12 (Lịch sử 6–11, Hiện đại H5–H11, Thời sự 05–11/12); phiếu nguồn tại `PHIEU-NGUON-GIAO-DUC-05-11-12-2026.md`. Hai lưu ý nguồn: ngày văn bản học phí 10 tháng là 26/10/2026 (01/11 là ngày báo chí đưa tin); bài Thời sự 05–11/12 tạm liên kết tới bài đã có thay cho các bài Lịch sử 17, 24 chưa xuất bản theo bảng 9.2, cần bổ sung khi các bài đó lên. Tuần 1 học được: bài Thời sự dễ trượt thành liệt kê tỷ lệ phần trăm — giữ đơn vị ("đầu mối" ≠ điểm trường) và ghi mức chắc chắn ngay trong bài.
